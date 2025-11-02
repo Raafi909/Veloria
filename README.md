@@ -1,0 +1,2 @@
+# Veloria
+Discord Moderation Bot
